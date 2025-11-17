@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escuela Bolivariana "Bararida"</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <button id="menu-toggle" class="menu-toggle">☰</button> 
+        <div class="logo">
+            <img src="imagenes escuela/logo.jpg" alt="Logo de la Escuela">
+        </div>
+        <h1>Escuela Bolivariana "Bararida"</h1>
+    </header>
+    
+    <div class="container">
+        <nav class="sidebar" id="sidebar">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="Grados.html">Grados y secciones</a></li>
+                <li><a href="Acerca.html">Acerca de Nosotros</a></li>
+               <li><a href="Galeria.html">Galeria</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="Manual.html">Manual de Usuario</a></li>
+            </ul>
+        </nav>
+        
+        <main class="content" id="content">
+            <section id="inicio">
+                <h2>Bienvenidos a la Escuela Bolivariana "Bararida"</h2>
+                <p>Es un placer darte la bienvenida a nuestro espacio Informativo
+                   La Escuela Bolivariana "Bararida" es mas que una institucion, somos una comunidad dedicada a la formacion de nuestros estudiantes. Desde nuestros inicios hemos cultivado un ambiente de aprendizaje, respeto y compromiso social.</p>
+                <img src="imagenes escuela/IMG-20251022-WA0097.jpg" alt="frente">
+            </section>
+            <div class="contenedor">
+            <section id="contacto">
+                <h2>Contacto</h2>   
+                <p>    
+                <b>Teléfono: 0424-5167032</b></p>   
+                <p><b>Email: EscuelaBararidaBolivariana@gmail.com</b></p>
+                <a href="https://maps.app.goo.gl/FoHMhJyh9t9dXXWt7">Google Maps</a>
+            </section>
+            </div>
+        </main>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Escuela Bolivariana "Bararida". </p>
+         <section class="social-media">
+            <h3>Redes Sociales</h3>
+           
+            <a href="https://www.instagram.com/escuelabararida?igsh=cjVsOGptZzRhZDk0" target="_blank">Instagram</a>
+          
+        </section>
+        
+    </footer>
+
+  
+     <script>document.addEventListener('DOMContentLoaded', function() {
+  const menuToggle = document.getElementById('menu-toggle');
+  const sidebar = document.getElementById('sidebar');
+  const content = document.getElementById('content');
+
+  menuToggle.addEventListener('click', function(event) {
+    sidebar.classList.toggle('active');
+    content.classList.toggle('shifted');
+    event.stopPropagation(); // Evita que el clic se propague al documento
+  });
+
+  document.addEventListener('click', function() {
+    if (sidebar.classList.contains('active')) {
+      sidebar.classList.remove('active');
+      content.classList.remove('shifted');
+    }
+  });
+
+  // Evita que los clics dentro del sidebar cierren el menú
+  sidebar.addEventListener('click', function(event) {
+    event.stopPropagation();
+  });
+});
+</script>
+</body>
+</html>
